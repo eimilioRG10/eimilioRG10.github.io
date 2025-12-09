@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Arquitectura de Computadoras</title>
+        <link rel="stylesheet" href="proyecto1.css" type="text/css">
+    </head>
+    <body>
+        <div class="unidad-container">
+        <h1>Arquitectura de Computadoras</h1>
+        </div>
+            <div class="nav-buttons">
+            <a href="#unidad1">Unidad 1</a>
+            <a href="#unidad2">Unidad 2</a>
+            <a href="#unidad3">Unidad 3</a>
+            <a href="#unidad4">Unidad 4</a>
+            <a href="#practicas">Prácticas</a>
+            <a href="#equipos">Equipos</a>
+        </div>
+
+        <div class="unidad-container">
+        <h2>UNIDAD 1</h2>
+            <h2 id="unidad1">1.1 Modelos de arquitectura</h2>
+                <p>Los modelos de arquitectura de computadoras definen la estructura 
+                fundamental y el funcionamiento de un sistema informático, 
+                especialmente cómo se interconectan
+                la Unidad Central de Procesamiento (CPU) y la Memoria.</p>
+
+                    <h4>Arquitectura de Von Neumann</h4>
+                        <p>La arquitectura de Von Neumann, propuesta por John von Neumann en 1945, 
+                        es un modelo de computadora que utiliza una única memoria para almacenar 
+                        tanto los datos como las instrucciones del programa. 
+                        Esta arquitectura se basa en el concepto de un ciclo de instrucción 
+                        que consta de tres etapas principales: 
+                        búsqueda (fetch), decodificación (decode) y ejecución (execute).</p>
+
+                        <img src="https://elpuig.xeill.net/Members/vcarceler/c1/didactica/apuntes/ud2/na1/arquitectura_von_newmann.png" alt="Arquitectura de Von Neumann">
+
+                    <h4>Arquitectura Harvard</h4>
+                        <p>La arquitectura Harvard, por otro lado, separa la memoria de datos 
+                        y la memoria de instrucciones en dos unidades distintas. 
+                        Esto permite que la CPU pueda acceder simultáneamente a las instrucciones 
+                        y a los datos, lo que puede mejorar el rendimiento en ciertas aplicaciones. 
+                        La arquitectura Harvard es comúnmente utilizada en sistemas embebidos 
+                        y microcontroladores.</p>
+
+                        <img src="imagenes/harvard.png" alt="Arquitectura Harvard">
+
+
+            <h2>1.2 Unidad Central de Procesamiento (CPU)</h2>
+                <p>La Unidad Central de Procesamiento (CPU), también conocida como 
+                procesador, es el componente funcional principal o el "cerebro" de la
+                computadora. Es un conjunto de circuitos electrónicos que se encarga de:</p>
+
+                    <ul>
+                        <li>Ejecutar el sistema operativo y las aplicaciones.</li>
+                        <li>Gestionar las operaciones y el procesamiento de tareas.</li>
+                    </ul>
+
+                    <img src="imagenes/procesador.jpg" alt="Descripción de la imagen">
+
+                <h3>1.2.3 Sistema De entrada Y Salida</h3>
+                        <p>El Sistema de Entrada y Salida (I/O) se refiere a los componentes y métodos que 
+                        permiten a la computadora comunicarse con el mundo exterior y con sus propios 
+                        componentes internos.</p>
+
+                        <ul>
+                            <li> Función: Gestiona el flujo de datos entre la CPU y los dispositivos periféricos 
+                                (o simplemente periféricos). Esto libera a la CPU de la carga de trabajo de gestionar 
+                                directamentela comunicación con cada dispositivo.</li>
+                        </ul>
+
+                <h3>1.2.4 Buses</h3>
+                        <p>En informática, un Bus es una vía o canal electrónico compartido por el que se transfieren 
+                        datos entre los diferentes componentes de una computadora. Imagínalo como una carretera digital.</p>
+
+                            <ul>
+                            <li> Función: Facilita la comunicación y transferencia de datos entre la CPU, la memoria y los 
+                                dispositivos periféricos. Los buses permiten que estos componentes intercambien información 
+                                de manera eficiente.</li>
+                            </ul>
+        </div>
+
+        <div class="unidad-container">
+        <h2 id="unidad2">UNIDAD 2</h2>    
+            <h2>2.1 Organización del procesador</h2>
+                <p>La organización del procesador describe la manera en que se conectan y cooperan los componentes 
+                internos de la CPU para ejecutar instrucciones. Incluye elementos como la Unidad Aritmética Lógica (ALU), 
+                la Unidad de Control, los registros internos, los buses que transportan datos y señales, y los mecanismos 
+                de interfaz con la memoria. Estos componentes trabajan de forma coordinada para permitir que la CPU lea, decodifique 
+                y ejecute las instrucciones de un programa de manera eficiente.</p>
+            <h2>2.2 Estructura de registros</h2>
+                <p>Los registros son pequeñas unidades de almacenamiento ubicadas dentro de la CPU y representan el tipo de memoria 
+                más rápida del sistema.</p>
+
+                <img src="imagenes/registros.png" alt="Descripción de la imagen">
+
+                    <h3>2.2.1 Registros visibles para el usuario</h3>
+                        <p>Los registros visibles para el usuario son aquellos que pueden ser utilizados directamente mediante instrucciones
+                        del lenguaje máquina o ensamblador. Estos registros permiten almacenar temporalmente valores, direcciones o datos necesarios
+                        para operaciones aritméticas, lógicas o de control de flujo. Entre ellos se encuentran los registros de propósito general, 
+                        los registros acumuladores y los registros utilizados para indexación y apuntadores, que facilitan el acceso rápido a la información
+                        durante la ejecución de un programa.</p>
+
+                    <h3>2.2.2 Registros de control</h3>
+                        <p>Los registros de control son utilizados por el procesador para dirigir, supervisar y coordinar el funcionamiento interno del sistema. 
+                        No son accesibles directamente por el usuario y se encargan de almacenar información relacionada con el estado de ejecución, como la dirección 
+                        de la siguiente instrucción, el contenido de la instrucción actual o la dirección de memoria que está siendo accedida. Entre los registros de 
+                        control más importantes se encuentran el contador de programa, el registro de instrucción y los registros de dirección y datos asociados a la memoria.</p>
+
+                    <h3>2.2.3 Registros de estados</h3>
+                        <p>Los registros de estado, también conocidos como banderas o flags, contienen indicadores que reflejan los resultados de operaciones realizadas por la CPU. 
+                        Estos indicadores permiten determinar condiciones como si el resultado es cero, si hubo acarreo, si ocurrió un desbordamiento o si el resultado fue negativo. 
+                        Los registros de estado se actualizan automáticamente después de muchas instrucciones y sirven como referencia para decisiones de control dentro de los programas, 
+                        especialmente en saltos condicionales y operaciones lógicas.</p>
+
+            <h2>2.3 Ciclo de la instrucción</h2>
+                <p>El ciclo de instrucción es el proceso mediante el cual el procesador ejecuta paso a paso cada instrucción de un programa. Este ciclo incluye la etapa de búsqueda de la 
+                instrucción en la memoria, su decodificación para interpretar qué operación debe realizarse y su posterior ejecución mediante la unidad correspondiente dentro del procesador. 
+                Este proceso se repite continuamente y constituye la base del funcionamiento de cualquier CPU moderna.</p>
+
+                <img src="imagenes/cicloInstruccion.jpg" alt="Descripción de la imagen">
+
+                    <h3>2.3.1 Ciclio Fetch - Decode - Execute (FDE)</h3>
+                        <p>El ciclo Fetch-Decode-Execute (FDE) es el proceso fundamental que sigue una CPU para ejecutar instrucciones de un programa. 
+                        Consiste en tres etapas principales:</p>
+
+                        <ul>
+                            <li><strong>Fetch (Búsqueda):</strong> En esta etapa, la CPU recupera la instrucción desde la memoria utilizando la dirección almacenada en el contador de programa (PC). 
+                            La instrucción se carga en el registro de instrucción (IR) para su posterior procesamiento.</li>
+
+                            <li><strong>Decode (Decodificación):</strong> Durante esta fase, la CPU interpreta la instrucción almacenada en el registro de instrucción. 
+                            El decodificador de instrucciones analiza el código operativo (opcode) y determina qué operación debe realizarse, así como los operandos involucrados.</li>
+
+                            <li><strong>Execute (Ejecución):</strong> En esta etapa final, la CPU lleva a cabo la operación especificada por la instrucción decodificada. 
+                            Esto puede implicar realizar cálculos aritméticos o lógicos en la Unidad Aritmética Lógica (ALU), mover datos entre registros o memoria, o interactuar con dispositivos de entrada/salida.</li>
+                        </ul>
+
+
+                    <h3>2.3.2 Segmentación</h3>
+                        <p>La segmentación es una técnica utilizada en la arquitectura de computadoras para mejorar el rendimiento del procesamiento de instrucciones. 
+                        Consiste en dividir el ciclo de instrucción en varias etapas que pueden superponerse, permitiendo que múltiples instrucciones se procesen simultáneamente en diferentes fases del ciclo. 
+                        Esto aumenta la eficiencia al aprovechar mejor los recursos del procesador y reducir el tiempo de espera entre instrucciones.</p>
+
+
+                    <h3>2.3.3 Características y funciones</h3>
+                        <p>Las características y funciones de la segmentación incluyen:</p>
+                        <ul>
+                            <li><strong>Paralelismo:</strong> Permite que varias instrucciones se procesen al mismo tiempo en diferentes etapas del ciclo de instrucción, aumentando la eficiencia del procesador.</li>
+                            <li><strong>Reducción del tiempo de ciclo:</strong> Al dividir el ciclo de instrucción en etapas más pequeñas, se reduce el tiempo total necesario para completar cada instrucción.</li>
+                            <li><strong>Mejora del rendimiento:</strong> La segmentación puede aumentar la velocidad de ejecución de programas al permitir un flujo continuo de instrucciones a través del procesador.</li>
+                            <li><strong>Complejidad en el diseño:</strong> La implementación de la segmentación puede aumentar la complejidad del diseño del procesador, ya que requiere mecanismos para manejar conflictos y dependencias entre instrucciones.</li>
+                        </ul>
+
+            <h2>2.4 Modos de direccionamiento</h2>
+                <p>Los modos de direccionamiento determinan la forma en que una instrucción accede a los datos o direcciones necesarias para su ejecución. Cada modo define un método distinto para obtener el operando, 
+                ya sea incluyéndolo directamente en la instrucción, indicando una posición de memoria, utilizando un registro o calculando direcciones mediante desplazamientos. Estos modos optimizan el uso de la memoria 
+                y facilitan la programación en bajo nivel.</p>
+
+                    <h3>2.4.1 Según el procesador</h3>
+                        <p>La disponibilidad y el funcionamiento de los modos de direccionamiento pueden variar según el tipo de procesador y su arquitectura. Algunos procesadores incluyen modos avanzados como direccionamiento
+                        indexado, basado en pila o relativo, mientras que otros utilizan estructuras más simples. Cada arquitectura define sus propios modos con el fin de maximizar el rendimiento y adaptarse a su conjunto de instrucciones.</p>
+
+            <h2>2.5 Estudio CPU</h2>
+                <p>El estudio de la CPU (Unidad Central de Procesamiento) implica analizar su arquitectura, funcionamiento y componentes clave. 
+                La CPU es el cerebro de la computadora, responsable de ejecutar instrucciones y procesar datos. 
+                Este estudio abarca aspectos como la organización interna, los registros, el ciclo de instrucción, los modos de direccionamiento y las técnicas de optimización como la segmentación. 
+                Comprender estos elementos es esencial para diseñar sistemas informáticos eficientes y mejorar el rendimiento del procesamiento.</p>
+
+        </div>
+
+        <div class="unidad-container">
+        <h2 id="unidad3">UNIDAD 3</h2>
+            <h2>3.1 Chipset</h2>
+                <p>El chipset es un conjunto de circuitos integrados que actúan como intermediarios entre el procesador y el resto de los componentes del sistema. Su función principal es coordinar el flujo de datos entre 
+                la CPU, la memoria, los dispositivos de entrada y salida, y otros componentes de la placa base. El chipset determina las capacidades del sistema, como el tipo de memoria compatible, la velocidad del bus, el 
+                soporte para almacenamiento y la cantidad de dispositivos que se pueden conectar. En términos generales, el chipset se divide en dos secciones principales: el controlador que se comunica directamente con la 
+                CPU y el que gestiona la entrada y salida, garantizando que todas las partes de la computadora trabajen de manera sincronizada y eficiente.</p>
+
+                <img src="imagenes/chipset.jpg" alt="Descripción de la imagen">
+
+                <h3>3.1.1 CPU</h3>
+                    <p>La CPU es el componente central con el que el chipset mantiene comunicación directa. A través de buses dedicados, el chipset envía y recibe información del procesador, asegurándose de que las instrucciones
+                    y los datos fluyan correctamente hacia la memoria, los dispositivos de almacenamiento y los periféricos. Además, el chipset determina la compatibilidad entre la placa base y los distintos modelos de CPU, ya 
+                    que debe corresponder al tipo de socket, la arquitectura y las tecnologías soportadas.</p>
+
+                <h3>3.1.2 Controlador del bus</h3>
+                    <p>El controlador del bus es una parte esencial del chipset que gestiona la comunicación entre la CPU y otros componentes del sistema a través de los buses de datos, direcciones y control. Este controlador 
+                    regula el flujo de información, asegurando que los datos se transfieran de manera eficiente y sin conflictos. Además, el controlador del bus puede manejar diferentes tipos de buses, como el bus frontal (FSB), 
+                    el bus PCI y otros, adaptándose a las velocidades y protocolos específicos de cada uno para optimizar el rendimiento del sistema.</p>
+
+                <h3>3.1.3 E/S</h3>
+                    <p>El subsistema de entrada y salida, administrado por el chipset, coordina la comunicación entre la computadora y los dispositivos externos, como teclados, ratones, impresoras, unidades USB y tarjetas de 
+                    expansión. Este subsistema controla los puertos y protocolos de comunicación necesarios para que los periféricos funcionen correctamente y puedan intercambiar datos con la CPU y la memoria.</p>
+
+                <h3>3.1.4 Controlador de interrupciones</h3>
+                    <p>El controlador de interrupciones es un componente crucial del chipset que gestiona las señales de interrupción generadas por los dispositivos periféricos y otros componentes del sistema. 
+                    Cuando un dispositivo necesita atención de la CPU, envía una señal de interrupción al controlador, que prioriza y organiza estas solicitudes para asegurar que la CPU pueda responder de manera eficiente. 
+                    Esto permite que la CPU interrumpa su flujo normal de ejecución para atender eventos importantes, mejorando la capacidad de respuesta del sistema y facilitando la multitarea.</p>
+
+                <h3>3.1.5 Tipos de transferencia</h3>
+                    <p>Los tipos de transferencia gestionados por el chipset incluyen transferencias de datos síncronas y asíncronas, así como transferencias directas de memoria (DMA). 
+                    Las transferencias síncronas requieren que la CPU y los dispositivos periféricos estén sincronizados en el tiempo, mientras que las asíncronas permiten una comunicación más flexible. 
+                    La transferencia DMA permite que los dispositivos periféricos accedan directamente a la memoria sin la intervención constante de la CPU, lo que mejora la eficiencia y reduce la carga de trabajo del procesador.</p>
+
+
+                <h3>3.1.6 Circuitos de temporizacion</h3>
+                    <p>Los circuitos de temporización en el chipset son responsables de generar y distribuir señales de reloj que sincronizan las operaciones de la CPU y otros componentes del sistema. 
+                    Estas señales aseguran que todas las partes del sistema funcionen en armonía, permitiendo que las instrucciones se ejecuten en el momento adecuado y que los datos se transfieran correctamente entre la CPU, 
+                    la memoria y los dispositivos periféricos. La precisión y estabilidad de estos circuitos son fundamentales para el rendimiento general del sistema.</p>
+
+
+                <h3>3.1.7 Controladores de video</h3>
+                    <p>Los controladores de video integrados en el chipset gestionan la comunicación entre la CPU y la tarjeta gráfica o el subsistema de video. 
+                    Estos controladores son responsables de procesar y transmitir datos gráficos, permitiendo la visualización de imágenes, videos y gráficos en la pantalla. 
+                    Además, los controladores de video pueden manejar funciones como la aceleración gráfica, la gestión de múltiples monitores y la compatibilidad con diferentes resoluciones y formatos de pantalla.</p>
+                
+            <h2>3.2 Almacenamiento</h2>
+                <p>El almacenamiento en computadoras se refiere a los dispositivos y medios utilizados para guardar datos e información de manera permanente o temporal. 
+                Existen varios tipos de almacenamiento, cada uno con sus propias características y usos:</p>
+
+                <img src="imagenes/almacenamiento.jpg" alt="Descripción de la imagen">
+
+                    <ul>
+                        <li><strong>Almacenamiento primario:</strong> Incluye la memoria RAM (Memoria de Acceso Aleatorio) y la memoria caché, que son volátiles y se utilizan para almacenar datos e instrucciones
+                            que la CPU necesita acceder rápidamente durante la ejecución de programas.</li>
+                        <li><strong>Almacenamiento secundario:</strong> Comprende dispositivos como discos duros (HDD), unidades de estado sólido (SSD) y unidades ópticas (CD/DVD). Estos dispositivos ofrecen almacenamiento 
+                            no volátil y se utilizan para guardar datos a largo plazo.</li>
+                        <li><strong>Almacenamiento terciario:</strong> Se refiere a sistemas de almacenamiento masivo, como cintas magnéticas o bibliotecas de discos, que se utilizan para copias de seguridad y archivado de 
+                            grandes volúmenes de datos.</li>
+                        <li><strong>Almacenamiento en la nube:</strong> Permite guardar datos en servidores remotos accesibles a través de Internet, ofreciendo flexibilidad y escalabilidad en el almacenamiento de información.</li>
+                    </ul>
+                
+            <h2>3.3 Fuentes de alimentacion</h2>
+                <p>Las fuentes de alimentación en computadoras son dispositivos que convierten la corriente alterna (CA) de la red eléctrica en corriente continua (CC) adecuada para alimentar los componentes internos del sistema. 
+                Estas fuentes proporcionan diferentes voltajes y corrientes necesarios para el funcionamiento de la placa base, la CPU, los discos duros, las tarjetas gráficas y otros periféricos. 
+                Las fuentes de alimentación modernas suelen incluir características como protección contra sobrecargas, eficiencia energética y regulación de voltaje para garantizar un suministro estable y seguro.</p>
+
+                <img src="imagenes/fuenteAlimentacion.jpg" alt="Descripción de la imagen">
+
+            <h2>3.4 Ambientes de servicio</h2>
+                <p>Son entornos tecnológicos donde los sistemas de cómputo brindan 
+                soporte a diferentes actividades humanas y empresariales.En arquitectura de computadoras, implican el uso de hardware,
+                software, redes y bases de datos para ofrecer servicios eficientes.Se dividen principalmente en negocios, industria y comercio 
+                electrónico, cada uno con necesidades tecnológicas específicas.</p>
+
+                <ul>
+                    <li><strong>Negocios:</strong> Utilizan sistemas de cómputo para gestión financiera, recursos humanos y operaciones diarias, mejorando la eficiencia y productividad.</li>
+                    <li><strong>Industria:</strong> Emplean tecnologías avanzadas como automatización, control de procesos y análisis de datos para optimizar la producción y garantizar la calidad.</li>
+                    <li><strong>Comercio electrónico:</strong> Plataformas en línea que facilitan la compra y venta de productos y servicios, utilizando sistemas de pago seguros, gestión de inventarios y atención al cliente.</li>
+                </ul>
+        </div>
+
+        <div class="unidad-container">
+        <h2 id="unidad4">UNIDAD 4</h2>
+            <h2>4.1 Aspectos basicos de la computacion paralela</h2>
+                <p>La computación paralela es una técnica que permite dividir tareas complejas en sub-tareas más pequeñas que pueden ser procesadas simultáneamente por múltiples unidades de procesamiento. 
+                Esto mejora significativamente el rendimiento y la eficiencia en la ejecución de programas, especialmente en aplicaciones que requieren un alto poder de cálculo, como simulaciones científicas, análisis de datos y procesamiento de imágenes. 
+                La computación paralela se basa en la idea de aprovechar la capacidad de múltiples procesadores o núcleos para trabajar juntos en la resolución de problemas, reduciendo el tiempo total necesario para completar las tareas.</p>
+
+                <img src="imagenes/compuParalela.png" alt="Descripción de la imagen">
+
+            <h2>4.2 Tipos de computacion paralela</h2>
+                <p>Existen varios tipos de computación paralela, cada uno con sus propias características y aplicaciones:</p>
+
+                <ul>
+                    <li><strong>Paralelismo a Nivel de Bit:</strong>Aumentar el tamaño de la palabra de datos que un procesador puede manejar</li>
+                    <li><strong>Paralelismo a Nivel de Instrucción (ILP):</strong>Ejecutar múltiples instrucciones de un mismo programa al mismo tiempo dentro de un solo procesador.</li>
+                    <li><strong>Paralelismo a Nivel de Hilo (TLP):</strong>Múltiples hilos (de uno o varios procesos) se ejecutan concurrentemente en los núcleos de un procesador.</li>
+                    <li><strong>Paralelismo a Nivel de Tarea/Proceso:</strong>Tareas o procesos completamente independientes se ejecutan en paralelo en diferentes procesadores.</li>
+                </ul>
+
+            <h2>4.3 Sistema de memoria compartida</h2> 
+                <p>Los sistemas de memoria compartida son arquitecturas de computación paralela en las que múltiples procesadores tienen acceso a una memoria común. 
+                Esto permite que los procesadores compartan datos y se comuniquen de manera eficiente, facilitando la coordinación y sincronización de tareas. 
+                En estos sistemas, la memoria compartida actúa como un espacio central donde los procesadores pueden leer y escribir datos, lo que simplifica el desarrollo de programas paralelos al eliminar la necesidad de mecanismos complejos de comunicación entre procesadores. 
+                Sin embargo, también plantea desafíos relacionados con la coherencia de la memoria y la gestión del acceso concurrente.</p>
+
+                <ul>
+                    <li><strong>Arquitectura UMA (Uniform Memory Access):</strong>El tiempo de acceso a la memoria es igual para todos los procesadores, sin importar qué procesador realiza la solicitud.</li>
+                    <li><strong>Arquitectura NUMA (Non-Uniform Memory Access):</strong>El tiempo de acceso a la memoria NO es uniforme. Cada procesador tiene una memoria local de acceso rápido, pero también 
+                    puede acceder a la memoria remota de otros procesadores(más lento).</li>
+                </ul>
+
+            <h2>4.4 Sismetas de memoria distribuido</h2>
+                <p>Los sistemas de memoria distribuida son arquitecturas de computación paralela en las que cada procesador tiene su propia memoria local, y no existe una memoria compartida accesible por todos los procesadores. 
+                En estos sistemas, los procesadores se comunican entre sí mediante el envío de mensajes a través de una red de interconexión. 
+                Esta arquitectura es común en clústeres de computadoras y supercomputadoras, donde la escalabilidad y la capacidad de manejar grandes volúmenes de datos son cruciales. 
+                Los sistemas de memoria distribuida permiten un alto grado de paralelismo y pueden ser más eficientes en términos de rendimiento para ciertas aplicaciones, aunque también requieren técnicas específicas para la 
+                comunicación y sincronización entre procesadores.</p>
+
+            <h2>4.5 Casos de estudio</h2>
+                <p>Los casos de estudio en computación paralela incluyen ejemplos prácticos y aplicaciones que ilustran cómo se implementan y utilizan las técnicas de paralelismo en diferentes contextos. 
+                Algunos casos de estudio destacados son:</p>
+
+                <ul>
+                    <li><strong>Simulaciones científicas:</strong> Utilizan computación paralela para modelar fenómenos complejos, como el clima, la dinámica molecular y la física de partículas, permitiendo realizar cálculos intensivos en menos tiempo.</li>
+                    <li><strong>Procesamiento de imágenes y video:</strong> Aplicaciones que requieren procesamiento rápido de grandes volúmenes de datos visuales, como la edición de video en tiempo real y el reconocimiento facial.</li>
+                    <li><strong>Análisis de big data:</strong> Plataformas que emplean computación paralela para procesar y analizar grandes conjuntos de datos, facilitando la extracción de información valiosa en áreas como la investigación médica y el comercio electrónico.</li>
+                    <li><strong>Inteligencia artificial y aprendizaje automático:</strong> Utilizan arquitecturas paralelas para entrenar modelos complejos de manera más eficiente, acelerando el desarrollo de aplicaciones inteligentes.</li>
+                </ul>
+        </div>
+
+
+        <div class="unidad-container">
+            <h2 id="practicas">Practicas</h2>
+                <h3>Práctica #1: Componentes Básicos de Computadora</h3>
+                    <p><strong>Objetivo:</strong> Identificar los componentes principales de una computadora y sus funciones.</p>
+                
+                <table border="1">
+                <tr>
+                    <th>Componente</th>
+                    <th>Función</th>
+                    <th>Características</th>
+                </tr>
+                <tr>
+                    <td>Tarjeta Madre</td>
+                    <td>Es el circuito principal que conecta e integra todos los componentes del computador, permitiendo la comunicación entre ellos.</td>
+                    <td>• Factor de forma: Define el tamaño y la disposición (ATX, Micro-ATX, Mini-ITX). • Zócalo (Socket): Determina la compatibilidad con el procesador (CPU). • Ranuras de memoria: Espacios para insertar la memoria RAM (ej. DDR4, DDR5).</td>
+                </tr>
+                <tr>
+                    <td>Disco Duro</td>
+                    <td>Almacenar de forma permanente el sistema operativo, los programas y los archivos del usuario, incluso cuando el equipo está apagado.</td>
+                    <td>• Tipo: Puede ser mecánico (HDD) o de estado sólido (SSD). • Capacidad: Medida en Gigabytes (GB) o Terabytes (TB). • Velocidad: De lectura y escritura (más rápido en los SSD).</td>
+                </tr>
+                <tr>
+                    <td>Memoria RAM</td>
+                    <td>Almacenar de forma temporal los datos y programas que el procesador está utilizando en el momento. Es una memoria volátil, su contenido se borra al apagar el equipo.</td>
+                    <td>• Capacidad: Medida en Gigabytes (GB). • Tipo y Generación: (ej. DDR4, DDR5). • Velocidad (Frecuencia): Medida en Megahertz (MHz). • Latencia: El tiempo que tarda en responder a una petición.</td>
+                </tr>
+                <tr>
+                    <td>Fuente de Alimentación</td>
+                    <td>Convertir la corriente alterna (AC) de la toma de corriente en corriente directa (DC) con los voltajes necesarios para alimentar todos los componentes del computador.</td>
+                    <td>• Potencia (Wattage): La cantidad máxima de energía que puede suministrar (ej. 550W, 750W). • Certificación de eficiencia: Indica cuánta energía se aprovecha (ej. 80 Plus Bronze, Gold). • Modularidad: Puede ser no modular (todos los cables fijos), semi-modular o modular (cables extraíbles).</td>
+                </tr>
+            </table>
+
+            <img src="imagenes/placa3.jpg" alt="Descripción de la imagen">
+            <img src="imagenes/ram1.jpg" alt="Descripción de la imagen">
+            <img src="imagenes/fuentePoder.jpg" alt="Descripción de la imagen">
+            <img src="imagenes/discoDuro.jpg" alt="Descripción de la imagen">
+
+        </div>
+
+        <div class="unidad-container">
+
+            <h3>Práctica #2: Consulta de Fichas Técnicas de Procesadores</h3>
+            <p><strong>Objetivo:</strong> Consultar y analizar las características técnicas de diferentes procesadores vistos en el laboratorio.</p>
+            
+            <h4>Procesadores Intel:</h4>
+            <ul>
+                <li><strong>Intel Pentium Dual Core E2140:</strong>
+                    <ul>
+                        <li>Núcleos / Hilos: 2 núcleos, 2 hilos</li>
+                        <li>Frecuencia base: 1,60 GHz</li>
+                        <li>Multiplicador del CPU: 8x</li>
+                        <li>Velocidad del bus (FSB): 800 MHz</li>
+                        <li>Caché L2: 1 MB compartido</li>
+                    </ul>
+                    <img src="imagenes/procesador1.jpg" alt="Descripción de la imagen">
+                </li>
+                <li><strong>Intel Xeon 05:</strong>
+                    <ul>
+                        <li>Núcleos / hilos: 4 núcleos, 4 hilos</li>
+                        <li>Frecuencia base: 2,20 GHz</li>
+                        <li>Caché L3: 10 MB</li>
+                        <li>Socket (zócalo): LGA 1356</li>
+                    </ul>
+                    <img src="imagenes/procesador2.jpg" alt="Descripción de la imagen">
+                </li>
+                <li><strong>Intel Pentium 3/III:</strong>
+                    <ul>
+                        <li>Núcleos: 1</li>
+                        <li>Hilos: 1</li>
+                        <li>Frecuencias típicas: desde 450 MHz hasta 1.4 GHz</li>
+                        <li>Caché L2: 256 KB o 512 KB según la versión</li>
+                    </ul>
+                    <img src="imagenes/procesador3.jpg" alt="Descripción de la imagen">
+                </li>
+            </ul>
+
+            <h4>Procesadores AMD:</h4>
+            <ul>
+                <li><strong>AMD Sempron SDA3000AIO2BXS:</strong>
+                    <ul>
+                        <li>Mononúcleo (1 core / 1 thread)</li>
+                        <li>Frecuencia real del CPU: 2.0 GHz</li>
+                        <li>Caché L1: 64 KB datos + 64 KB instrucciones</li>
+                        <li>Caché L2: 256 KB</li>
+                        <li>Núcleo: Thoroughbred-B (derivado de Athlon XP)</li>
+                    </ul>
+                </li>
+            </ul>
+            
+        </div>
+
+
+        <div class="unidad-container">
+            <h3>Práctica #3: Identificación de Componentes de Almacenamiento</h3>
+            <p><strong>Objetivo:</strong> Desensamblar parcialmente el equipo para identificar componentes de almacenamiento y memoria.</p>
+            <p><strong>Procedimiento:</strong> Durante esta práctica se abrió el equipo, se retiraron los módulos (RAM y SSD) correspondientes. Después de eso se encendió el equipo para ver lo que pasaba si el equipo no tenía los módulos RAM y lo que sucedió fue que la computadora hizo un sonido de advertencia y no lograba cargar el sistema operativo. Posteriormente se reinstalaron los componentes.</p>
+            <p><strong>Componentes identificados:</strong></p>
+            <ul>
+                <li><strong>Memoria RAM:</strong> 1 módulo DDR4 de 16 GB, modelo HMA82GU6JJR8N-VK, 2Rx8 PC4-2666V-UB1-11.</li>
+                <li><strong>Almacenamiento:</strong> SSD WD Green de 1 TB</li>
+            </ul>
+            <p><strong>Conclusión:</strong> Durante esta práctica aprendí a manipular el hardware y familiarizarme con los componentes de almacenamiento de información y fue mi primera práctica con un equipo funcional.</p>
+
+            <h3>Práctica #4: Desensamblaje y Ensamblaje Completo</h3>
+            <p><strong>Objetivo:</strong> Desensamblar completamente el equipo y volver a ensamblarlo, identificando todos los componentes principales.</p>
+            <p><strong>Procedimiento:</strong> Durante esta práctica volvimos a desarmar el equipo pero esta vez en lugar de quedarnos solamente en los módulos RAM y el almacenamiento quitamos todos los componentes dejando el gabinete limpio para nuevamente volver a armar el equipo de nuevo.</p>
+            <p><strong>Componentes identificados:</strong></p>
+            <ul>
+                <li><strong>Disipador de calor:</strong> Sistema de refrigeración del procesador</li>
+                <li><strong>Placa Madre:</strong> Modelo OEM usado por HP. Compatible con componentes básicos del equipo. Incluye puertos SATA, PCIe y slots de RAM según configuración.</li>
+                <li><strong>Tarjeta de Red:</strong> Velocidad inalámbrica de hasta 150 Mbps. Interfaz PCI Express x1. Antena desmontable en banda de 2.4 GHz.</li>
+                <li><strong>Fuente de poder:</strong> Potencia de 500 W. Certificación 80 Plus Gold. Voltaje de entrada 100–240 V.</li>
+                <li><strong>Unidad de estado sólido (SSD):</strong> Western Digital WD Green SATA SSD de 1TB. Lecturas de hasta ~545 MB/s. Interfaz SATA III. Bajo consumo energético.</li>
+            </ul>
+        </div>
+
+        <div class="unidad-container">
+            <h2 id="equipos">Equipos</h2>
+
+                <h3>Diseño de Equipos - Configuraciones Recomendadas</h3>
+            
+            <h4>Procesadores - Clasificación por Gama</h4>
+            
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Fabricante</th>
+                        <th>Gama</th>
+                        <th>Modelos / Comentarios</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="3">Intel</td>
+                        <td>Gama Baja</td>
+                        <td>
+                            <ul>
+                                <li>Intel Celeron G6900 — opciones básicas de 2 núcleos.</li>
+                                <li>Intel Pentium Gold G7400 — 2 núcleos, soporta Hyper-Threading (4 hilos).</li>
+                                <li>Intel Core i3-13100F — 4 P-cores / 8 hilos, sin gráficos integrados.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Gama Media</td>
+                        <td>
+                            <ul>
+                                <li>Intel Core i3-14100F</li>
+                                <li>Intel Core i5-13400F — arquitectura híbrida (P-cores + E-cores).</li>
+                                <li>Intel Core i5-14600K/KF — rendimiento superior, desbloqueado para overclock.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Gama Alta</td>
+                        <td>
+                            <ul>
+                                <li>Intel Core i7-13700K/KF — más núcleos e hilos, frecuencias altas.</li>
+                                <li>Intel Core i9-13900K/KF — máximo número de núcleos y altas frecuencias.</li>
+                                <li>Intel Core i9-14900K/KF — tope de gama, hasta ~6.0 GHz de fábrica.</li>
+                            </ul>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td rowspan="3">AMD</td>
+                        <td>Gama Baja</td>
+                        <td>
+                            <ul>
+                                <li>AMD Athlon 3000G — APU con gráficos integrados para oficina.</li>
+                                <li>AMD Ryzen 3 4100</li>
+                                <li>AMD Ryzen 5 5600 — buen rendimiento en juegos/productividad (AM4).</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Gama Media</td>
+                        <td>
+                            <ul>
+                                <li>AMD Ryzen 5 7600 / 7600X — entrada a AM5, buen rendimiento por núcleo.</li>
+                                <li>AMD Ryzen 5 8600G — APU adecuada para gaming sin GPU dedicada.</li>
+                                <li>AMD Ryzen 7 5700X3D — 3D V-Cache para mejorar rendimiento en juegos.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Gama Alta</td>
+                        <td>
+                            <ul>
+                                <li>AMD Ryzen 7 7700X — excelente para gaming con buena eficiencia.</li>
+                                <li>AMD Ryzen 7 7800X3D — variante con 3D V-Cache.</li>
+                                <li>AMD Ryzen 9 7900X — alto conteo de núcleos para render y virtualización.</li>
+                            </ul>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h4>Configuraciones de Equipos Completos</h4>
+            
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Fabricante</th>
+                        <th>Gama</th>
+                        <th>Procesador</th>
+                        <th>Placa base</th>
+                        <th>RAM</th>
+                        <th>Almacenamiento</th>
+                        <th>Gráficos</th>
+                        <th>Fuente</th>
+                        <th>Refrigeración / Gabinete</th>
+                        <th>Uso ideal</th>
+                        <th>Precio estimado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td rowspan="3" align="center">Intel</td>
+                        <td>Gama Baja</td>
+                        <td>Intel Core i3-13100F</td>
+                        <td>H610 o B660 (LGA 1700)</td>
+                        <td>16 GB DDR4 3200 MHz</td>
+                        <td>SSD NVMe 512 GB</td>
+                        <td>NVIDIA GTX 1650 o similar</td>
+                        <td>500W 80+ Bronze</td>
+                        <td>—</td>
+                        <td>Oficina, navegación, juegos básicos, multitarea ligera</td>
+                        <td>$9,315.00 MXN</td>
+                    </tr>
+                    <tr>
+                        <td>Gama Media</td>
+                        <td>Intel Core i5-13400F</td>
+                        <td>B760M</td>
+                        <td>16 GB DDR4</td>
+                        <td>SSD NVMe 500 GB</td>
+                        <td>RTX 3060</td>
+                        <td>550W 80+ Bronze</td>
+                        <td>Gabinete ATX con ventiladores</td>
+                        <td>Gaming 1080p/1440p, diseño básico, multitarea</td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td>Gama Alta</td>
+                        <td>Intel Core i9-14900K</td>
+                        <td>Z790</td>
+                        <td>32 GB DDR5</td>
+                        <td>SSD NVMe 1 TB Gen4</td>
+                        <td>RTX 4080 Super</td>
+                        <td>850W 80+ Gold</td>
+                        <td>AIO 360 mm / Gabinete premium con gran flujo</td>
+                        <td>Gaming 4K, edición profesional, IA, render pesado</td>
+                        <td>$55,200.00 MXN</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="3" align="center">AMD</td>
+                        <td>Gama Baja</td>
+                        <td>AMD Athlon 3000G</td>
+                        <td>A320M</td>
+                        <td>8 GB DDR4</td>
+                        <td>SSD 240 GB</td>
+                        <td>Radeon Vega integrada</td>
+                        <td>400W</td>
+                        <td>Gabinete económico</td>
+                        <td>Tareas escolares, ofimática, navegación</td>
+                        <td>—</td>
+                    </tr>
+                    <tr>
+                        <td>Gama Media</td>
+                        <td>AMD Ryzen 5 7600</td>
+                        <td>B650</td>
+                        <td>16 GB DDR5</td>
+                        <td>SSD NVMe 1 TB</td>
+                        <td>RX 6700 XT</td>
+                        <td>650W 80+ Bronze</td>
+                        <td>Gabinete ATX ventilado</td>
+                        <td>Gaming 1440p, diseño, trabajos pesados</td>
+                        <td>$20,850.00 MXN</td>
+                    </tr>
+                    <tr>
+                        <td>Gama Alta</td>
+                        <td>Ryzen 7 7800X3D</td>
+                        <td>X670</td>
+                        <td>32 GB DDR5</td>
+                        <td>SSD NVMe 1 TB Gen4</td>
+                        <td>RX 7900 XTX</td>
+                        <td>850W 80+ Gold</td>
+                        <td>AIO 280/360 mm / Gabinete premium</td>
+                        <td>Gaming competitivo, 4K, streaming, productividad</td>
+                        <td>—</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>
